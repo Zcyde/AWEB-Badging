@@ -1,0 +1,66 @@
+/* General reset and font */
+:host {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navigation bar */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  background-color: #007bff;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+  background-color: #0056b3;
+}
+
+nav a.active {
+  background-color: #fff;
+  color: #007bff;
+  font-weight: bold;
+}
+
+/* Footer styling */
+footer {
+  text-align: center;
+  padding: 20px 10px;
+  background-color: #007bff;
+  color: #fff;
+  margin-top: 40px;
+  font-size: 14px;
+  position: relative;
+}
+
+/* Optional: sticky footer */
+body, html {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+router-outlet {
+  flex: 1;
+}
+
+/* Optional: page content spacing */
+:host > router-outlet + * {
+  margin-top: 20px;
+}

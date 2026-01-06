@@ -1,0 +1,70 @@
+/* HERO SECTION */
+.hero {
+  height: 350px;
+  background-image: url('/assets/city.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 40px;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+/* CONTENT SECTION */
+.content {
+  padding: 40px;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* CARD */
+.card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: left;
+  background-color: #fff;
+}
+
+.image-box {
+  height: 140px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* makes image cover area nicely */
+  display: block;
+}
+
+
+.card h4 {
+  margin: 10px 0 5px;
+}
+
+.card p {
+  color: #555;
+}

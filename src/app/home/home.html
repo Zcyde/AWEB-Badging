@@ -1,0 +1,23 @@
+<!-- HERO SECTION -->
+<div class="hero">
+  <div class="hero-content">
+    <h1>{{ title }}</h1>
+    <p>{{ subtitle }}</p>
+    <h4>Early-Bird Registrations Open!</h4>
+  </div>
+</div>
+
+<!-- CONTENT SECTION -->
+<section class="content">
+  <h3>Join our Research Conferences around the Globe!</h3>
+
+  <div class="cards">
+    <div class="card" *ngFor="let place of locations">
+      <div class="image-box">
+        <img [src]="place.img" [alt]="place.country + ' image'">
+      </div>
+      <h4>{{ place.country }}</h4>
+      <p>{{ place.capital }}</p>
+    </div>
+  </div>
+</section>

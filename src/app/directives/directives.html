@@ -1,0 +1,9 @@
+<p>Our Partners</p>
+
+<div class="partners-cards">
+  <div class="partner-card" *ngFor="let partner of partners">
+    <img [src]="partner.logo" [alt]="partner.name + ' logo'" class="partner-logo">
+    <h4>{{ partner.name }}</h4>
+    <p>{{ partner.rating }}</p>
+  </div>
+</div>
